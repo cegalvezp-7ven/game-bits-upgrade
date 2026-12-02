@@ -1,0 +1,478 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: #111116;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-background: #111116;
+  --color-surface: #191920;
+  --color-border: #30303b;
+  --color-primary: #a855f7;
+  --color-primary-light: #c084fc;
+  --color-text: #ffffff;
+  --color-text-muted: #aaaab8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-background);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-size: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  overflow-wrap: break-word;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #9333ea;
+  color: #fff;
+}
+
+/*MODO ADMIN GLOBAL*/
+.app-container.admin-theme {
+  --color-background: #09101a;
+  --color-surface: #0c1929;
+  --color-border: #1e3a5f;
+  --color-primary: #0284c7;
+  --color-primary-light: #00f2fe;
+  --color-text: #ffffff;
+  --color-text-muted: #94a3b8;
+
+  background-color: #09101a;
+  min-height: 100vh;
+}
+
+.app-container.admin-theme ::selection {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.app-container.admin-theme .main-header {
+  background: #07131f !important;
+  border-bottom-color: rgba(0, 242, 254, 0.35) !important;
+}
+
+.app-container.admin-theme .logo span,
+.app-container.admin-theme .brand-logo span,
+.app-container.admin-theme .navbar-brand span,
+.app-container.admin-theme .footer-brand span,
+.app-container.admin-theme .main-header a span,
+.app-container.admin-theme .brand-accent,
+.app-container.admin-theme .nav-links-section a:hover,
+.app-container.admin-theme .nav-links-section a.active,
+.app-container.admin-theme .nav-links-section a.active-admin-link,
+.app-container.admin-theme .nav-links-section a[aria-current="page"],
+.app-container.admin-theme .user-name {
+  background: none !important;
+  -webkit-text-fill-color: #00f2fe !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .nav-links-section a.active,
+.app-container.admin-theme .nav-links-section a.active-admin-link,
+.app-container.admin-theme .nav-links-section a[aria-current="page"] {
+  border-bottom-color: #00f2fe !important;
+}
+
+.app-container.admin-theme .cart-link,
+.app-container.admin-theme .admin-panel-btn {
+  border-color: rgba(0, 242, 254, 0.45) !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .cart-badge {
+  background: #00f2fe !important;
+  color: #04101a !important;
+}
+
+.app-container.admin-theme .btn-primary,
+.app-container.admin-theme .add-to-cart-btn,
+.app-container.admin-theme .hero-btn,
+.app-container.admin-theme .checkout-btn,
+.app-container.admin-theme .submit-btn,
+.app-container.admin-theme button[type="submit"] {
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  border-color: #00f2fe !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .product-card,
+.app-container.admin-theme .promo-card,
+.app-container.admin-theme .info-card,
+.app-container.admin-theme .cart-summary {
+  background-color: #0c1929 !important;
+  border-color: rgba(0, 242, 254, 0.25) !important;
+}
+
+.app-container.admin-theme .product-card:hover {
+  border-color: #00f2fe !important;
+  box-shadow: 0 8px 24px rgba(0, 242, 254, 0.15) !important;
+}
+
+.app-container.admin-theme .product-price,
+.app-container.admin-theme .product-category,
+.app-container.admin-theme .section-eyebrow,
+.app-container.admin-theme .highlight-text {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme input:focus,
+.app-container.admin-theme select:focus,
+.app-container.admin-theme textarea:focus {
+  border-color: #00f2fe !important;
+  box-shadow: 0 0 0 2px rgba(0, 242, 254, 0.15) !important;
+}
+
+.app-container.admin-theme .main-footer {
+  background: #060f19 !important;
+  border-top-color: rgba(0, 242, 254, 0.25) !important;
+}
+
+.app-container.admin-theme .cart-hero {
+  background: linear-gradient(180deg, #0b1e33 0%, #09101a 100%) !important;
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+}
+
+.app-container.admin-theme .cart-eyebrow,
+.app-container.admin-theme .cart-item-subtotal,
+.app-container.admin-theme .cart-total-amount {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .cart-empty-card,
+.app-container.admin-theme .cart-item,
+.app-container.admin-theme .cart-summary {
+  background: #0c1929 !important;
+  border-color: rgba(0, 242, 254, 0.28) !important;
+  box-shadow: 0 4px 20px rgba(0, 242, 254, 0.08) !important;
+}
+
+.app-container.admin-theme .quantity-selector {
+  background: #060d17 !important;
+  border-color: #1e3a5f !important;
+}
+
+.app-container.admin-theme .quantity-selector button {
+  background: #132842 !important;
+}
+
+.app-container.admin-theme .quantity-selector button:hover {
+  background: #1d3c61 !important;
+}
+
+.app-container.admin-theme .cart-btn-secondary,
+.app-container.admin-theme .cart-btn-outline {
+  border-color: #00f2fe !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .cart-btn-secondary:hover,
+.app-container.admin-theme .cart-btn-outline:hover {
+  background: rgba(0, 242, 254, 0.12) !important;
+}
+
+.app-container.admin-theme .cart-btn-primary {
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .contact-hero {
+  background: linear-gradient(180deg, #0b1e33 0%, #09101a 100%) !important;
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+}
+
+.app-container.admin-theme .contact-eyebrow {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .contact-card {
+  background: #0c1929 !important;
+  border-color: rgba(0, 242, 254, 0.3) !important;
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.12) !important;
+}
+
+.app-container.admin-theme .contact-form .form-group input,
+.app-container.admin-theme .contact-form .form-group textarea {
+  background: #060d17 !important;
+  border-color: #1e3a5f !important;
+}
+
+.app-container.admin-theme .contact-submit-btn {
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .contact-success-msg {
+  background: rgba(0, 242, 254, 0.12) !important;
+  border-color: #00f2fe !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .home-page {
+  background: #09101a !important;
+}
+
+.app-container.admin-theme .home-hero {
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+  background:
+    radial-gradient(ellipse at 80% 45%, rgba(2, 132, 199, 0.35) 0%, transparent 45%),
+    linear-gradient(110deg, #0b1e33, #09101a 75%) !important;
+}
+
+.app-container.admin-theme .home-badge {
+  border-color: rgba(0, 242, 254, 0.45) !important;
+  background: #0c2238 !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .home-hero h1 span,
+.app-container.admin-theme .home-hero-decoration span,
+.app-container.admin-theme .home-section-label,
+.app-container.admin-theme .home-view-all {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .home-cta {
+  border-color: #00f2fe !important;
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .home-cta:hover {
+  filter: brightness(1.1);
+}
+
+.app-container.admin-theme .home-collections {
+  border-top-color: rgba(0, 242, 254, 0.22) !important;
+  background: #0c1929 !important;
+}
+
+.app-container.admin-theme .about-hero {
+  background: linear-gradient(180deg, #0b1e33 0%, #09101a 100%) !important;
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+}
+
+.app-container.admin-theme .about-eyebrow {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .about-card {
+  background: #0c1929 !important;
+  border-color: rgba(0, 242, 254, 0.3) !important;
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.12) !important;
+}
+
+.app-container.admin-theme .product-detail-card {
+  background: #0c1929 !important;
+  border-color: rgba(0, 242, 254, 0.3) !important;
+  box-shadow: 0 0 30px rgba(0, 242, 254, 0.12) !important;
+}
+
+.app-container.admin-theme .product-detail-image-wrapper img {
+  border-color: #1e3a5f !important;
+}
+
+.app-container.admin-theme .product-detail-price,
+.app-container.admin-theme .back-link-container a {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .cart-success-message {
+  background: rgba(0, 242, 254, 0.12) !important;
+  border-color: #00f2fe !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .products-page {
+  background: #09101a !important;
+}
+
+.app-container.admin-theme .products-hero {
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(2, 132, 199, 0.35) 0%, transparent 65%),
+    #0b1e33 !important;
+}
+
+.app-container.admin-theme .products-eyebrow {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .product-filter select {
+  border-color: #1e3a5f !important;
+  background: #0c1929 !important;
+}
+
+.app-container.admin-theme .category-filters button {
+  border-color: #1e3a5f !important;
+  background: #0c1929 !important;
+  color: #cbd5e1 !important;
+}
+
+.app-container.admin-theme .category-filters button:hover,
+.app-container.admin-theme .category-filters button.selected {
+  border-color: #00f2fe !important;
+  background: #0e3a5c !important;
+  color: #ffffff !important;
+}
+
+.app-container.admin-theme .products-empty {
+  color: #94a3b8 !important;
+}
+
+.app-container.admin-theme .promociones-hero {
+  background: linear-gradient(180deg, #0b1e33 0%, #09101a 100%) !important;
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+}
+
+.app-container.admin-theme .promociones-eyebrow {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .product-detail-info span:first-child,
+.app-container.admin-theme .product-badge,
+.app-container.admin-theme .category-badge {
+  background: rgba(0, 242, 254, 0.12) !important;
+  border-color: rgba(0, 242, 254, 0.35) !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .product-card {
+  border-color: rgba(0, 242, 254, 0.2) !important;
+  background: #0c1929 !important;
+}
+
+.app-container.admin-theme .product-card:hover {
+  border-color: #00f2fe !important;
+}
+
+.app-container.admin-theme .product-card-image {
+  background: #091320 !important;
+}
+
+.app-container.admin-theme .product-card-badge {
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+}
+
+.app-container.admin-theme .product-card-type,
+.app-container.admin-theme .product-card-footer span {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .home-page {
+  background: #09101a !important;
+}
+
+.app-container.admin-theme .home-section-label {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .home-cta {
+  border-color: #00f2fe !important;
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .home-cta:hover {
+  filter: brightness(1.1);
+}
+
+.app-container.admin-theme .home-collections {
+  border-top-color: rgba(0, 242, 254, 0.22) !important;
+  background: #0c1929 !important;
+}
+
+.app-container.admin-theme .hero-organism {
+  border-bottom-color: rgba(0, 242, 254, 0.22) !important;
+  background:
+    radial-gradient(ellipse at 80% 45%, rgba(2, 132, 199, 0.35) 0%, transparent 45%),
+    linear-gradient(110deg, #0b1e33, #09101a 75%) !important;
+}
+
+.app-container.admin-theme .hero-badge {
+  border-color: rgba(0, 242, 254, 0.45) !important;
+  background: #0c2238 !important;
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .hero-content h1 span,
+.app-container.admin-theme .hero-decoration span {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .hero-cta {
+  border-color: #00f2fe !important;
+  background: linear-gradient(135deg, #0284c7, #00f2fe) !important;
+  color: #04101a !important;
+  font-weight: 800;
+}
+
+.app-container.admin-theme .hero-cta:hover {
+  filter: brightness(1.1);
+}
+
+.app-container.admin-theme .section-heading-eyebrow,
+.app-container.admin-theme .section-heading-action {
+  color: #00f2fe !important;
+}
+
+.app-container.admin-theme .section-heading-action:hover {
+  filter: brightness(1.15);
+}
